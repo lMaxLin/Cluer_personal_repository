@@ -28,7 +28,7 @@
 - Unit-тесты для валидации бизнес-правил
 
 Исходный коммит:
-- [`1bec085`] (https://github.com/Vanady39/cluer/commit/1bec085) - реализована модель сценариев
+- [`1bec085`](https://github.com/Vanady39/cluer/commit/1bec085) - реализована модель сценариев
 
 #### Hint (Подсказка)
 - Сущность `Hint` с полями: ID, текст, шаг подсказки в сценарии, селектор DOM-элемента, размещение (placement), дата создания
@@ -43,7 +43,7 @@
 - Unit-тесты для валидации полей и связей
 
 Исходный коммит:
-- [`fd074d3`] (https://github.com/Vanady39/cluer/commit/fd074d3) - реализована модель сценариев
+- [`fd074d3`](https://github.com/Vanady39/cluer/commit/fd074d3) - реализована модель сценариев
 
 ### HTTP-обработчики (net/http + Swagger)
 - `CreateTour` ( POST /tours ) — создание тура с валидацией JSON-тела; 
@@ -55,7 +55,7 @@
 - Unit-тесты для всех обработчиков
 
 Исходный коммит:
-- [`39a39ed`] (https://github.com/Vanady39/cluer/commit/39a39ed) - реализованы HTTP-хендлеры
+- [`39a39ed`](https://github.com/Vanady39/cluer/commit/39a39ed) - реализованы HTTP-хендлеры
 
 ### Сервисный слой (TourService, HintService)
 `TourService`:
@@ -69,8 +69,8 @@
 - приватная функция validateHint.
 
 Исходные коммиты:
-- [`f2dd5ed`] (https://github.com/Vanady39/cluer/commit/f2dd5ed) -  реализация HintService с валидацией.
-- [`896b6cd`] (https://github.com/Vanady39/cluer/commit/896b6cd) -  реализация Tours с валидацией.
+- [`f2dd5ed`](https://github.com/Vanady39/cluer/commit/f2dd5ed) -  реализация HintService с валидацией.
+- [`896b6cd`](https://github.com/Vanady39/cluer/commit/896b6cd) -  реализация Tours с валидацией.
 
 ### In-Memory хранилище
 
@@ -79,7 +79,7 @@
 - Синхронизация доступа (безопасность при конкурентном доступе)
 
 Исходный коммит:
-- [`28b159f`] (https://github.com/Vanady39/cluer/commit/28b159f) - Реализованы in-memory репозитории для локальной разработки и тестов без необходимости поднимать базу данных
+- [`28b159f`](https://github.com/Vanady39/cluer/commit/28b159f) - Реализованы in-memory репозитории для локальной разработки и тестов без необходимости поднимать базу данных
 
 ### Тесты
 
@@ -94,9 +94,9 @@
 Запуск: `go test ./...`
 
 Исходные коммиты:
-- [`5df830a`] (https://github.com/Vanady39/cluer/commit/5df830a) - набор комплексных юнит-тестов для HTTP-хендлеров
-- [`3bb3cfa`] (https://github.com/Vanady39/cluer/commit/3bb3cfa) - юнит-тесты для подсказок
-- [`c4c0f20`] (https://github.com/Vanady39/cluer/commit/c4c0f20) - юнит-тесты для TourService
+- [`5df830a`](https://github.com/Vanady39/cluer/commit/5df830a) - набор комплексных юнит-тестов для HTTP-хендлеров
+- [`3bb3cfa`](https://github.com/Vanady39/cluer/commit/3bb3cfa) - юнит-тесты для подсказок
+- [`c4c0f20`](https://github.com/Vanady39/cluer/commit/c4c0f20) - юнит-тесты для TourService
 
 ### Структура репозитория
 
